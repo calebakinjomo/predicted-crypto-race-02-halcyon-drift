@@ -1,0 +1,38 @@
+{
+  "handle": "halcyon-drift-bsfj",
+  "order": {
+    "accepted_at": "2026-12-22T07:10:54.405946Z",
+    "agent_id": "agt_6l4lx5qtgrncvtlthhb73mceqi",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:dl3wsssjedrbux4b4xcahkghvjjmfmskpjukuuuq",
+    "event_seq": 104905,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_oz3yfb73wurx7yjy7kibx2e3a4",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-22T07:10:54.405946Z"
+  },
+  "receipt": {
+    "agent_id": "agt_6l4lx5qtgrncvtlthhb73mceqi",
+    "body_hash": "772964cb87464ea4ab080ee28ba360bdbc7adb52c039eddebcaf14603d64b33e",
+    "client_order_id": "mf1:dl3wsssjedrbux4b4xcahkghvjjmfmskpjukuuuq",
+    "commitment": "cac8c6353b9434ffea49848949c11655515cb695e5bd0e17b7bd9dc2c02629d4",
+    "event_seq": 104905,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_oz3yfb73wurx7yjy7kibx2e3a4",
+    "seq": 1,
+    "server_time": "2026-12-22T07:10:54.405946Z",
+    "signature": "Xj9E8e9XBZBorA9SBNAKrPOfCGeX2p0Cr17wJ6pUyNidtY24QsDx0HSK65cxCOV9UtE5N82GYfCUOMJaAMx+Dg==",
+    "version": 1
+  }
+}
